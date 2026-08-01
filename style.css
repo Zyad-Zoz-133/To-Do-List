@@ -221,6 +221,10 @@ button:hover {
       box-shadow: 2px 2px 6px var(--highlight);
       margin: 20px 0;
       border-radius: 15px;
+      animation: scroll 2s ease-in 0s both;
+            animation-timeline: view();
+            animation-range: entry 20% cover 40%;
+            transition: all 0.3s ease-in;
 }
 
 .tasks-title {
@@ -261,4 +265,15 @@ button:hover {
       opacity: 0.8;
 }
 
+@keyframes scroll {
+      0% {
+            opacity: 0;
+            scale: 0.5;
+      }
+
+      100% {
+            opacity: 1;
+            scale: 1;
+      }
+}
 
