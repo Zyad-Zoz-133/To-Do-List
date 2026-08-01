@@ -8,7 +8,7 @@ const cancelCreateBtn = document.querySelector("#cancel-creat");
 const editBtn = document.querySelector("#Edit");
 const cancelEditBtn = document.querySelector("#cancel-edit");
 
-const searchTaskBtn = document.querySelector("#search");
+const searchTaskBtn = document.querySelector("#search-btn");
 const cancelSearchBtn = document.querySelector("#cancel-search");
 
 const deleteAllBtn = document.querySelector("#delete-all");
@@ -42,6 +42,9 @@ isEmpty();
 
 addBtn.addEventListener("click", function () {
   toggleContainer(addTaskContainer);
+   setTimeout(() => {
+     createInput.focus();
+   }, 200);
 });
 
 addTaskBtn.addEventListener("click", function () {
@@ -133,6 +136,9 @@ searchBtn.addEventListener("click", function () {
     alarm_("You don't have any tasks yet 📝", "edit-color");
   } else {
     toggleContainer(searchTaskContainer);
+     setTimeout(() => {
+       searchInput.focus();
+     }, 200);
     searchInput.addEventListener("input", search);
     search();
     cancelSearchBtn.addEventListener("click", function () {
@@ -181,6 +187,9 @@ function editTask(element) {
 
   editInput.value = taskName.textContent;
   toggleContainer(editTaskContainer);
+   setTimeout(() => {
+     editInput.focus();
+   }, 200);
 
   editBtn.onclick = function () {
     if (editInput.value == "") {
@@ -241,7 +250,7 @@ function updateCounter() {
     return;
   }
 
-  progress.textContent = (completed.length / task.length) * 100;
+  progress.textContent = Math.round((completed.length / task.length) * 100);
 }
 
 function isEmpty() {
@@ -282,3 +291,5 @@ function search() {
     }
   });
 }
+
+// TODO add tasks local storage
