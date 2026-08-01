@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>To-Do-List</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div id="alarm">dkljfd</div>
+    <div class="overlay"></div>
+    <div class="container">
+      <h1>todo better</h1>
+      <h4>organize your tasks</h4>
+      <div class="main">
+        <button class="add" id="green">add</button>
+        <button class="btn" id="blue">search</button>
+      </div>
+      <div class="add-task">
+        <h2>add new task</h2>
+        <input type="text" id="create" placeholder="Create a new task" />
+        <div class="container2">
+          <button class="add" id="add">Add</button>
+          <button class="cancel" id="cancel-creat">Cancel</button>
+        </div>
+      </div>
+      <div class="edit-task">
+        <h3>edit the task</h3>
+        <input type="text" id="edit" placeholder="edit the task" />
+        <div class="container2">
+          <button class="add" id="Edit">Submit</button>
+          <button class="cancel" id="cancel-edit">Cancel</button>
+        </div>
+      </div>
+      <div class="search-task">
+        <h3>search</h3>
+        <input type="text" id="search" placeholder="search" />
+        <div class="container2">
+          <button class="add" id="search-btn">search</button>
+          <button class="cancel" id="cancel-search">Cancel</button>
+        </div>
+      </div>
+      <div class="task-counter">
+        <p>Total tasks: <span>0</span></p>
+        <p>Completed tasks: <span>0</span></p>
+        <p>Remaining tasks: <span>0</span></p>
+        <p>Progress: <span>0</span>%</p>
+      </div>
+      <h2 class="tasks-title">Tasks</h2>
+      <div class="task-container">
+      </div>
+      <button id="delete-all" class="cancel">
+        Delete all tasks
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          viewBox="0 0 18 18"
+        >
+          <title>trash</title>
+          <g fill="#212121">
+            <path
+              d="M3.40771 5L3.90253 14.3892C3.97873 15.8531 5.18472 17 6.64862 17H11.3527C12.8166 17 14.0226 15.853 14.0988 14.3896L14.5936 5H3.40771Z"
+              fill="#212121"
+            ></path>
+            <path
+              d="M15.25 4H12V2.75C12 1.7852 11.2148 1 10.25 1H7.75C6.7852 1 6 1.7852 6 2.75V4H2.75C2.3359 4 2 4.3359 2 4.75C2 5.1641 2.3359 5.5 2.75 5.5H15.25C15.6641 5.5 16 5.1641 16 4.75C16 4.3359 15.6641 4 15.25 4ZM7.5 2.75C7.5 2.6143 7.6143 2.5 7.75 2.5H10.25C10.3857 2.5 10.5 2.6143 10.5 2.75V4H7.5V2.75Z"
+              fill="#212121"
+            ></path>
+          </g>
+        </svg>
+      </button>
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
