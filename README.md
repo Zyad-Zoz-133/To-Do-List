@@ -6,11 +6,7 @@ This project was created as part of my journey to improve my JavaScript and DOM 
 
 ## 🚀 Live Demo
 
-[View Live Demo](YOUR_GITHUB_PAGES_LINK)
-
-## 📸 Preview
-
-<!-- Add a screenshot of the project here -->
+[View Live Demo]([YOUR_GITHUB_PAGES_LINK](https://zyad-zoz-133.github.io/To-Do-List/))
 
 ## ✨ Features
 
